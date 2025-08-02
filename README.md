@@ -30,7 +30,7 @@ Academic institutions struggle with:
 
 ---
 
-## 🔬 How It Works
+## How It Works
 
 ### Inputs
 -  **Assignment text** from student
